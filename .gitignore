@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+
+# environments
+sadtalker_env/
+venv/
+
+# outputs
+output/
+results/
+*.mp4
+*.wav
+
+# OS files
+.DS_Store
+Thumbs.db

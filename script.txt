@@ -1,0 +1,8 @@
+Welcome to ElseIF.
+This is the Home section where we introduce the platform and its vision.
+
+This is the Docs section.
+Here developers can explore documentation, APIs, and guides to get started quickly.
+
+This is the Industries section.
+We showcase real-world AI use cases across education, healthcare, startups, and enterprise.
